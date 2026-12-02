@@ -1,0 +1,20 @@
+<%- include('partials/head.ejs') %>
+<body>
+    <h1>My Favorite Comics</h1>
+    <form action="/comic/new" >
+    <button>Add New Comic</button>
+    </form>
+
+
+   <% for (i=0; i < comic_sites.length; i++) { %>
+
+   <%=comic_sites[i].comicSiteName%> <br>
+   <%=comic_sites[i].comicSiteUrl%> <br>
+
+   <% } %>
+
+<%- include('partials/nav.ejs') %>
+    
+<%- include('partials/footer.ejs') %>
+</body>
+</html>
